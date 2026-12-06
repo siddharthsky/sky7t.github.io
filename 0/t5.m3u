@@ -1,4 +1,4 @@
-
+#EXTM3U x-tvg-url="http://localhost:5006/epg.xml.gz"
 
 #EXTINF:-1 tvg-id="612" tvg-name="ABP Majha" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ABP_Majha.png" tvg-language="Marathi" tvg-type="All Marathi" group-title="All Marathi", ABP Majha
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8
@@ -6,49 +6,49 @@ https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8
 #EXTINF:-1 tvg-id="617" tvg-name="TV9 Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Maharashtra.png" tvg-language="Marathi" tvg-type="All Marathi" group-title="All Marathi", TV9 Marathi
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marlygv8h/liveabr/playlist.m3u8
 
-#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://192.168.1.143:5006/catchup/iptv/1146.mpd?utc={utc}" tvg-id="1146" tvg-name="Sony Marathi SD" tvg-logo="http://192.168.1.143:5006/jtvimage/SonyMarathi.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Sony Marathi SD
+#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://localhost:5006/catchup/iptv/1146.mpd?utc={utc}" tvg-id="1146" tvg-name="Sony Marathi SD" tvg-logo="http://localhost:5006/jtvimage/SonyMarathi.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Sony Marathi SD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/1146
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/1146
 
-#EXTINF:-1 tvg-id="3100" tvg-name="Star Pravah Picture HD" tvg-logo="http://192.168.1.143:5006/jtvimage/StarPravahPictureHD1.png" tvg-language="Marathi" tvg-type="Movies" group-title="Movies", Star Pravah Picture HD
+#EXTINF:-1 tvg-id="3100" tvg-name="Star Pravah Picture HD" tvg-logo="http://localhost:5006/jtvimage/StarPravahPictureHD1.png" tvg-language="Marathi" tvg-type="Movies" group-title="Movies", Star Pravah Picture HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/3100
-http://192.168.1.143:5006/live/mpd/3100
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/3100
+http://localhost:5006/live/mpd/3100
 
 
-#EXTINF:-1 tvg-id="1326" tvg-name="Colors Marathi SD" tvg-logo="http://192.168.1.143:5006/jtvimage/ColorsMarathi1.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Colors Marathi SD
+#EXTINF:-1 tvg-id="1326" tvg-name="Colors Marathi SD" tvg-logo="http://localhost:5006/jtvimage/ColorsMarathi1.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Colors Marathi SD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/1326
-http://192.168.1.143:5006/live/mpd/1326
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/1326
+http://localhost:5006/live/mpd/1326
 
-#EXTINF:-1 tvg-id="755" tvg-name="Colors Marathi HD" tvg-logo="http://192.168.1.143:5006/jtvimage/ColorsMarathiHD1.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Colors Marathi HD
+#EXTINF:-1 tvg-id="755" tvg-name="Colors Marathi HD" tvg-logo="http://localhost:5006/jtvimage/ColorsMarathiHD1.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Colors Marathi HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/755
-http://192.168.1.143:5006/live/mpd/755
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/755
+http://localhost:5006/live/mpd/755
 
 
-#EXTINF:-1 tvg-id="336" tvg-name="Star Pravah HD" tvg-logo="http://192.168.1.143:5006/jtvimage/StarPravahHD1.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Star Pravah HD
+#EXTINF:-1 tvg-id="336" tvg-name="Star Pravah HD" tvg-logo="http://localhost:5006/jtvimage/StarPravahHD1.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Star Pravah HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/336
-http://192.168.1.143:5006/live/mpd/336
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/336
+http://localhost:5006/live/mpd/336
 
 
 #EXTINF:-1 tvg-id="414" tvg-name="Zee Yuva" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeYuva.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Zee Yuva
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/414
-http://192.168.1.143:5006/live/mpd/414
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/414
+http://localhost:5006/live/mpd/414
 
 
 #EXTINF:-1 tvg-id="153" tvg-name="Zee Talkies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTalkies.png" group-title="Movies", Zee Talkies
@@ -63,12 +63,12 @@ https://jt.drmlive.net/jiotvplus/153.mpd
 https://jt.drmlive.net/jiotvplus/1358.mpd
 
 
-#EXTINF:-1 tvg-id="2424" tvg-name="Sun Marathi" tvg-logo="http://192.168.1.143:5006/jtvimage/Sun_Marathi.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Sun Marathi
+#EXTINF:-1 tvg-id="2424" tvg-name="Sun Marathi" tvg-logo="http://localhost:5006/jtvimage/Sun_Marathi.png" tvg-language="Marathi" tvg-type="Entertainment" group-title="Entertainment", Sun Marathi
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/2424
-http://192.168.1.143:5006/live/mpd/2424
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/2424
+http://localhost:5006/live/mpd/2424
 
 
 #EXTINF:-1 tvg-id="ts336" tvg-name="DD Sahayadri" tvg-logo="http://127.0.0.1:5006/jtvimage/DD_Sahayadri.png" tvg-language="Marathi" tvg-type="All Marathi" group-title="All Marathi", DD Sahayadri
@@ -82,114 +82,114 @@ http://127.0.0.1:5006/live/695.m3u8
 ///////////////////////////////////////////////
 
 
-#EXTINF:-1 tvg-id="156" tvg-name="Star Gold HD" tvg-logo="http://192.168.1.143:5006/jtvimage/StarGoldHD11.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold HD
+#EXTINF:-1 tvg-id="156" tvg-name="Star Gold HD" tvg-logo="http://localhost:5006/jtvimage/StarGoldHD11.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/156
-http://192.168.1.143:5006/live/mpd/156
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/156
+http://localhost:5006/live/mpd/156
 
-#EXTINF:-1 tvg-id="1113" tvg-name="Star Gold Select HD" tvg-logo="http://192.168.1.143:5006/jtvimage/StarGoldSelectHD1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold Select HD
+#EXTINF:-1 tvg-id="1113" tvg-name="Star Gold Select HD" tvg-logo="http://localhost:5006/jtvimage/StarGoldSelectHD1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold Select HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/1113
-http://192.168.1.143:5006/live/mpd/1113
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/1113
+http://localhost:5006/live/mpd/1113
 
 
 #EXTINF:-1 tvg-id="1154" tvg-name="Star Gold 2" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_2.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold 2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/1154
-http://192.168.1.143:5006/live/mpd/1154
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/1154
+http://localhost:5006/live/mpd/1154
 
 
-#EXTINF:-1 tvg-id="3096" tvg-name="Star Gold 2 HD" tvg-logo="http://192.168.1.143:5006/jtvimage/StarGold2HD1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold 2 HD
+#EXTINF:-1 tvg-id="3096" tvg-name="Star Gold 2 HD" tvg-logo="http://localhost:5006/jtvimage/StarGold2HD1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold 2 HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/3096
-http://192.168.1.143:5006/live/mpd/3096
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/3096
+http://localhost:5006/live/mpd/3096
 
-#EXTINF:-1 tvg-id="3097" tvg-name="Star Gold Romance" tvg-logo="http://192.168.1.143:5006/jtvimage/StarGoldRomance1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold Romance
+#EXTINF:-1 tvg-id="3097" tvg-name="Star Gold Romance" tvg-logo="http://localhost:5006/jtvimage/StarGoldRomance1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold Romance
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/3097
-http://192.168.1.143:5006/live/mpd/3097
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/3097
+http://localhost:5006/live/mpd/3097
 
-#EXTINF:-1 tvg-id="3098" tvg-name="Star Gold Thrills" tvg-logo="http://192.168.1.143:5006/jtvimage/StarGoldThrills1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold Thrills
+#EXTINF:-1 tvg-id="3098" tvg-name="Star Gold Thrills" tvg-logo="http://localhost:5006/jtvimage/StarGoldThrills1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Gold Thrills
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/3098
-http://192.168.1.143:5006/live/mpd/3098
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/3098
+http://localhost:5006/live/mpd/3098
 
 
-#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://192.168.1.143:5006/catchup/iptv/476.mpd?utc={utc}" tvg-id="476" tvg-name="Sony Max HD" tvg-logo="http://192.168.1.143:5006/jtvimage/SonyMAX.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Sony Max HD
+#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://localhost:5006/catchup/iptv/476.mpd?utc={utc}" tvg-id="476" tvg-name="Sony Max HD" tvg-logo="http://localhost:5006/jtvimage/SonyMAX.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Sony Max HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/476
-http://192.168.1.143:5006/live/mpd/476
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/476
+http://localhost:5006/live/mpd/476
 
-#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://192.168.1.143:5006/catchup/iptv/289.mpd?utc={utc}" tvg-id="289" tvg-name="Sony Max SD" tvg-logo="http://192.168.1.143:5006/jtvimage/Sony_Max_SD.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Sony Max SD
+#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://localhost:5006/catchup/iptv/289.mpd?utc={utc}" tvg-id="289" tvg-name="Sony Max SD" tvg-logo="http://localhost:5006/jtvimage/Sony_Max_SD.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Sony Max SD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/289
-http://192.168.1.143:5006/live/mpd/289
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/289
+http://localhost:5006/live/mpd/289
 
 
-#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://192.168.1.143:5006/catchup/iptv/3418.mpd?utc={utc}" tvg-id="3418" tvg-name="Sony MAX1" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyMAX1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Sony MAX1
+#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://localhost:5006/catchup/iptv/3418.mpd?utc={utc}" tvg-id="3418" tvg-name="Sony MAX1" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyMAX1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Sony MAX1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/3418
-http://192.168.1.143:5006/live/mpd/3418
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/3418
+http://localhost:5006/live/mpd/3418
 
-#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://192.168.1.143:5006/catchup/iptv/483.mpd?utc={utc}" tvg-id="483" tvg-name="Sony MAX2" tvg-logo="http://192.168.1.143:5006/jtvimage/SonyMAX2.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Sony MAX2
+#EXTINF:-1 catchup="default" catchup-days="7" catchup-source="http://localhost:5006/catchup/iptv/483.mpd?utc={utc}" tvg-id="483" tvg-name="Sony MAX2" tvg-logo="http://localhost:5006/jtvimage/SonyMAX2.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Sony MAX2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/483
-http://192.168.1.143:5006/live/mpd/483
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/483
+http://localhost:5006/live/mpd/483
 
-#EXTINF:-1 tvg-id="482" tvg-name="Colors Cineplex" tvg-logo="http://192.168.1.143:5006/jtvimage/ColorsCineplex1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Colors Cineplex
+#EXTINF:-1 tvg-id="482" tvg-name="Colors Cineplex" tvg-logo="http://localhost:5006/jtvimage/ColorsCineplex1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Colors Cineplex
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/482
-http://192.168.1.143:5006/live/mpd/482
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/482
+http://localhost:5006/live/mpd/482
 
-#EXTINF:-1 tvg-id="1477" tvg-name="Colors Cineplex HD" tvg-logo="http://192.168.1.143:5006/jtvimage/ColorsCineplexHD1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Colors Cineplex HD
+#EXTINF:-1 tvg-id="1477" tvg-name="Colors Cineplex HD" tvg-logo="http://localhost:5006/jtvimage/ColorsCineplexHD1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Colors Cineplex HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/1477
-http://192.168.1.143:5006/live/mpd/1477
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/1477
+http://localhost:5006/live/mpd/1477
 
-#EXTINF:-1 tvg-id="1450" tvg-name="Colors Cineplex Superhit" tvg-logo="http://192.168.1.143:5006/jtvimage/ColorsCineplexSuperhit.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Colors Cineplex Superhit
+#EXTINF:-1 tvg-id="1450" tvg-name="Colors Cineplex Superhit" tvg-logo="http://localhost:5006/jtvimage/ColorsCineplexSuperhit.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Colors Cineplex Superhit
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/1450
-http://192.168.1.143:5006/live/mpd/1450
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/1450
+http://localhost:5006/live/mpd/1450
 
-#EXTINF:-1 tvg-id="1763" tvg-name="Colors Cineplex Bollywood" tvg-logo="http://192.168.1.143:5006/jtvimage/ColorsCineplexBollywood1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Colors Cineplex Bollywood
+#EXTINF:-1 tvg-id="1763" tvg-name="Colors Cineplex Bollywood" tvg-logo="http://localhost:5006/jtvimage/ColorsCineplexBollywood1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Colors Cineplex Bollywood
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/1763
-http://192.168.1.143:5006/live/mpd/1763
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/1763
+http://localhost:5006/live/mpd/1763
 
-#EXTINF:-1 tvg-id="1136" tvg-name="Star Utsav Movies" tvg-logo="http://192.168.1.143:5006/jtvimage/StarUtsavMovies1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Utsav Movies
+#EXTINF:-1 tvg-id="1136" tvg-name="Star Utsav Movies" tvg-logo="http://localhost:5006/jtvimage/StarUtsavMovies1.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Star Utsav Movies
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://192.168.1.143:5006/live/key/1136
-http://192.168.1.143:5006/live/mpd/1136
+#KODIPROP:inputstream.adaptive.license_key=http://localhost:5006/live/key/1136
+http://localhost:5006/live/mpd/1136
 
 
 
